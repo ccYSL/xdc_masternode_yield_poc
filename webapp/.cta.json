@@ -1,0 +1,23 @@
+{
+  "projectName": "webapp",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {},
+  "envVarValues": {
+    "CONVEX_DEPLOYMENT": "outgoing-dove-759",
+    "VITE_CONVEX_URL": "https://outgoing-dove-759.convex.cloud"
+  },
+  "git": false,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "compiler",
+    "convex",
+    "posthog"
+  ]
+}
